@@ -1,0 +1,6 @@
+name "openly"
+description "A simple vibe.d server application for openly.be"
+authors "Sara Tasche"
+copyright "Copyright © 2026, Sara Tasche"
+license "MIT"
+dependency "vibe-d" version="~>0.9"

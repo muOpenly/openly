@@ -1,0 +1,17 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/openly
+openly.so
+openly.dylib
+openly.dll
+libopenly.a
+openly.a
+openly.lib
+openly-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
